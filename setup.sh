@@ -32,7 +32,9 @@ sudo apt remove -y \
     onboard \
     eog \
     gpicview \
-    compton
+    compton \
+    deja-dup \
+    xterm
 sudo apt install -y python3-pip nano git
 sudo pip3 install -U jetson-stats
 sudo apt autoremove -y
