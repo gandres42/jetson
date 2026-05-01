@@ -39,5 +39,4 @@ sudo apt autoremove -y
 sudo systemctl set-default multi-user.target
 sudo groupadd docker
 sudo usermod -aG docker $USER
-newgrp docker
-docker run hello-world
+sudo reboot
