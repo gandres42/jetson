@@ -34,7 +34,9 @@ sudo apt remove -y \
     gpicview \
     compton \
     deja-dup \
-    xterm
+    xterm \
+    remmina \
+    rhythmbox
 sudo apt install -y python3-pip nano git
 sudo pip3 install -U jetson-stats
 sudo apt autoremove -y
